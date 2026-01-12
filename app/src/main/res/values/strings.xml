@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppTesis</string>
+    <string name="btn_enviar">Enviar</string>
+    <string name="btn_login">Ingresar</string>
+
+    <string name="hint_nombre">Nombre Completo</string>
+    <string name="hint_telefono">Telefono</string>
+    <string name="hint_descripcion">Ingresa una breve descripción</string>
+    <string name="hint_direcciónReferencial">Dirección referencial</string>
+    <string name="hint_distrito">Selecciona tu distrito</string>
+
+
+    <string name="signupTextRegistro">Ya tienes cuenta?, Inicia Sesión</string>
+    <string name="loginText">No estas registrado , registrate ahora</string>
+    <string name="loginText_Welcome">¡Hola! Que gusto verte de nuevo.</string>
+    <string name="signupTextColor">Inicia Sesión</string>
+    <string name="open_nav">Open Navigation Drawer</string>
+    <string name="close_nav">Close Navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="help_text">
+        Para reportar un punto de acumulación de residuos sólidos, simplemente toma una foto del lugar y agrega una breve descripción del problema. Asegúrate de que la foto sea clara y muestre el problema de manera evidente.
+    </string>
+    <string name="help_text2">
+        Al enviar el reporte, asegúrate de estar en el lugar de los hechos. La aplicación capturará la ubicación y los datos del reporte para enviarlos a nuestro sistema.
+    </string>
+    <string name="help_text3">
+        Asegúrate de conceder los permisos de ubicación y cámara, para que la aplicación pueda funcionar correctamente.
+    </string>
+    <string name="help_text4">
+        Tu reporte es importante para mantener limpios nuestros espacios públicos y proteger el medio ambiente.
+    </string>
+</resources>

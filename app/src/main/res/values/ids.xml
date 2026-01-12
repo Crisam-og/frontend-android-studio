@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvDireccion" type="id"/>
+    <item name="tvFecha" type="id"/>
+    <item name="tvDescripcion" type="id"/>
+    <item name="progressBar" type="id"/>
+    <item name="rvReportes" type="id"/>
+    <item name="imgReporte" type="id" />
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorapp">#00FF48</color>
+    <color name="purple">#109F92</color>
+    <color name="letra">#FF000000</color>
+    <color name="splash">#35CCBE</color>
+    <color name="red">#BC1015</color>
+    <color name="gris">#AFAFAF</color>
+
+
+
+</resources>
